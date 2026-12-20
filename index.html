@@ -1,511 +1,302 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Super Bancas | Plataforma Online Completa</title>
-
-<!-- SEO PRINCIPAL -->
-<meta name="description" content="Super Bancas é uma plataforma online moderna com acesso rápido, experiência otimizada para celular, suporte especializado e acesso imediato à plataforma.">
-<meta name="keywords" content="super bancas, superbancas, superbancas.net.br, superbancasbet.com.br, plataforma online, acesso online, jogos online">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="author" content="Super Bancas">
-<meta name="theme-color" content="#0a0a0a">
+<title>SuperBancas</title>
+<meta name="description" content="SuperBancas">
+<meta name="robots" content="index, follow">
 <link rel="canonical" href="https://superbancas.net.br/">
-
-<!-- OPEN GRAPH -->
-<meta property="og:title" content="Super Bancas">
-<meta property="og:description" content="Acesse agora a plataforma Super Bancas.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://superbancas.net.br/">
-<meta property="og:image" content="https://superbancas.net.br/superbancas.webp">
-
-<!-- TWITTER -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Super Bancas">
-<meta name="twitter:description" content="Acesse agora a plataforma Super Bancas.">
-<meta name="twitter:image" content="https://superbancas.net.br/superbancas.webp">
-
-<!-- FAVICON -->
+<meta name="theme-color" content="#080b10">
 <link rel="icon" type="image/webp" href="logosb.webp">
-
-<!-- GOOGLE FONTS -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-
-<!-- SEO ESTRUTURADO -->
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"Organization",
-  "name":"Super Bancas",
-  "url":"https://superbancas.net.br",
-  "logo":"https://superbancas.net.br/logosb.webp",
-  "sameAs":[
-    "https://superbancasbet.com.br"
-  ]
-}
-</script>
-
 <style>
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
-
-html{
-    scroll-behavior:smooth;
-}
-
-body{
-    font-family:'Poppins',sans-serif;
-    background:#050505;
-    color:#fff;
-    overflow-x:hidden;
-}
-
-body::before{
-    content:'';
-    position:fixed;
-    inset:0;
-    background:
-    radial-gradient(circle at top,#5f4300 0%,#050505 45%);
-    z-index:-1;
-}
-
-header{
-    width:100%;
-    padding:18px 7%;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    position:sticky;
-    top:0;
-    background:rgba(0,0,0,0.72);
-    backdrop-filter:blur(12px);
-    border-bottom:1px solid rgba(255,215,0,0.08);
-    z-index:999;
-}
-
-.logo{
-    display:flex;
-    align-items:center;
-    gap:14px;
-}
-
-.logo img{
-    width:58px;
-    height:58px;
-    object-fit:contain;
-}
-
-.logo h1{
-    font-size:29px;
-    color:#FFD700;
-    font-weight:800;
-    letter-spacing:1px;
-}
-
-.menu a{
-    color:#d6d6d6;
-    text-decoration:none;
-    margin-left:28px;
-    font-size:15px;
-    transition:0.3s;
-}
-
-.menu a:hover{
-    color:#FFD700;
-}
-
-.hero{
-    width:100%;
-    min-height:100vh;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    padding:70px 7%;
-}
-
-.hero-container{
-    width:100%;
-    max-width:1300px;
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:60px;
-    align-items:center;
-}
-
-.hero-text h2{
-    font-size:65px;
-    line-height:1.05;
-    margin-bottom:26px;
-    font-weight:800;
-}
-
-.gold{
-    color:#FFD700;
-    text-shadow:0 0 24px rgba(255,215,0,0.35);
-}
-
-.hero-text p{
-    color:#d0d0d0;
-    font-size:18px;
-    line-height:1.9;
-    margin-bottom:34px;
-}
-
-.buttons{
-    display:flex;
-    gap:18px;
-    flex-wrap:wrap;
-}
-
-.btn{
-    padding:18px 34px;
-    border-radius:14px;
-    text-decoration:none;
-    font-weight:700;
-    transition:0.3s;
-    display:inline-flex;
-    align-items:center;
-    justify-content:center;
-}
-
-.btn-primary{
-    background:linear-gradient(135deg,#FFD700,#ffb300);
-    color:#000;
-    box-shadow:0 0 30px rgba(255,215,0,0.28);
-}
-
-.btn-primary:hover{
-    transform:translateY(-4px) scale(1.02);
-}
-
-.btn-secondary{
-    border:1px solid rgba(255,255,255,0.14);
-    color:#fff;
-    background:rgba(255,255,255,0.03);
-}
-
-.btn-secondary:hover{
-    border-color:#FFD700;
-    color:#FFD700;
-}
-
-.hero-image{
-    width:100%;
-}
-
-.hero-image img{
-    width:100%;
-    border-radius:28px;
-    border:2px solid rgba(255,215,0,0.16);
-    box-shadow:
-    0 0 40px rgba(255,215,0,0.12),
-    0 0 90px rgba(255,215,0,0.08);
-}
-
-.section{
-    width:100%;
-    padding:90px 7%;
-}
-
-.section-title{
-    text-align:center;
-    margin-bottom:60px;
-}
-
-.section-title h3{
-    font-size:42px;
-    margin-bottom:12px;
-}
-
-.section-title p{
-    color:#bcbcbc;
-}
-
-.cards{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:24px;
-}
-
-.card{
-    background:rgba(255,255,255,0.03);
-    border:1px solid rgba(255,255,255,0.08);
-    border-radius:24px;
-    padding:32px;
-    transition:0.3s;
-}
-
-.card:hover{
-    transform:translateY(-6px);
-    border-color:rgba(255,215,0,0.25);
-}
-
-.card h4{
-    font-size:24px;
-    margin-bottom:14px;
-    color:#FFD700;
-}
-
-.card p{
-    color:#cfcfcf;
-    line-height:1.8;
-}
-
-.cta{
-    text-align:center;
-    padding:110px 7%;
-}
-
-.cta h3{
-    font-size:52px;
-    margin-bottom:18px;
-}
-
-.cta p{
-    color:#d2d2d2;
-    margin-bottom:34px;
-    font-size:18px;
-}
-
-footer{
-    border-top:1px solid rgba(255,255,255,0.08);
-    text-align:center;
-    padding:30px 20px;
-    color:#9f9f9f;
-    font-size:14px;
-}
-
-.whatsapp{
-    position:fixed;
-    right:18px;
-    bottom:18px;
-    width:56px;
-    height:56px;
-    background:#25D366;
-    border-radius:50%;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    text-decoration:none;
-    box-shadow:0 0 20px rgba(37,211,102,0.38);
-    z-index:999;
-}
-
-.whatsapp svg{
-    width:28px;
-    height:28px;
-    fill:#fff;
-}
-
-@media(max-width:1050px){
-
-    .hero-container{
-        grid-template-columns:1fr;
-        text-align:center;
-    }
-
-    .buttons{
-        justify-content:center;
-    }
-
-    .cards{
-        grid-template-columns:1fr;
-    }
-
-    .hero-text h2{
-        font-size:52px;
-    }
-
-}
-
-@media(max-width:700px){
-
-    header{
-        padding:16px 5%;
-    }
-
-    .menu{
-        display:none;
-    }
-
-    .hero{
-        padding:50px 5%;
-    }
-
-    .hero-text h2{
-        font-size:40px;
-    }
-
-    .hero-text p{
-        font-size:16px;
-    }
-
-    .section,
-    .cta{
-        padding:70px 5%;
-    }
-
-    .section-title h3,
-    .cta h3{
-        font-size:32px;
-    }
-
-    .btn{
-        width:100%;
-    }
-
-    .whatsapp{
-        width:52px;
-        height:52px;
-        right:14px;
-        bottom:14px;
-    }
-
-}
-
+:root{color-scheme:dark;--gold:#f4c542;--gold2:#ffdf78;--bg:#080b10;--panel:#111720;--muted:#9aa5b3}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:var(--bg);font-family:Inter,Arial,sans-serif;color:#fff}
+#officialFrame{position:fixed;inset:0;width:100%;height:100%;border:0;background:#080b10}
+.float-launch{position:fixed;z-index:20;left:18px;bottom:18px;border:1px solid #f4c54288;border-radius:999px;padding:13px 18px;background:linear-gradient(135deg,#f8d45e,#d99a16);color:#111;font-weight:900;letter-spacing:.2px;box-shadow:0 10px 35px #0009;cursor:pointer}
+.float-launch:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.panel{position:fixed;z-index:30;left:18px;bottom:78px;width:min(430px,calc(100vw - 28px));max-height:min(78vh,760px);display:none;flex-direction:column;overflow:hidden;background:linear-gradient(160deg,#17202b,#0c1118 70%);border:1px solid #e9bd4c66;border-radius:20px;box-shadow:0 22px 80px #000c}
+.panel.open{display:flex}
+.panel-head{display:flex;align-items:center;justify-content:space-between;padding:16px 17px;border-bottom:1px solid #ffffff14;background:#ffffff06}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.7px}
+.brand-mark{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(135deg,#ffe58c,#d69a1b);color:#17120a}
+.close{width:34px;height:34px;border:1px solid #ffffff22;border-radius:10px;background:#ffffff0a;color:#fff;font-size:20px;cursor:pointer}
+.panel-body{padding:15px;overflow:auto}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:14px}
+.tab{border:1px solid #ffffff18;border-radius:10px;padding:10px 4px;background:#ffffff08;color:#cbd3dc;font-size:12px;font-weight:800;cursor:pointer}
+.tab.active{background:#f4c542;color:#17120a;border-color:#f4c542}
+.section-title{font-size:13px;color:var(--gold2);font-weight:900;letter-spacing:.5px;margin:4px 0 9px}
+.schedule{display:grid;grid-template-columns:repeat(2,1fr);gap:7px;margin-bottom:16px}
+.slot{padding:9px 10px;border:1px solid #ffffff12;border-radius:10px;background:#ffffff06;display:flex;justify-content:space-between;gap:8px;font-size:12px}
+.slot b{color:#fff}.slot span{color:#f5cf62;font-weight:800;white-space:nowrap}
+.day-note{font-size:11px;line-height:1.5;color:var(--muted);margin:-7px 0 15px}
+.generate{width:100%;border:0;border-radius:12px;padding:13px;background:linear-gradient(135deg,#ffe17b,#e0a923);color:#17120a;font-weight:950;font-size:14px;cursor:pointer}
+.generate:active{transform:scale(.99)}
+.result-head{display:flex;justify-content:space-between;align-items:center;margin:16px 0 9px}
+.result-head small{color:var(--muted)}
+.numbers{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}
+.number{position:relative;padding:11px 3px;text-align:center;border:1px solid #f4c54233;background:#f4c5420d;border-radius:10px;color:#ffe18a;font-size:17px;font-weight:900;letter-spacing:1px;font-variant-numeric:tabular-nums;cursor:pointer}
+.number:after{content:"COPIAR";display:block;margin-top:5px;color:#aeb8c4;font-size:8px;letter-spacing:.7px}
+.number:hover{background:#f4c54220;border-color:#f4c542}
+.valid-for{display:none;margin:-2px 0 10px;padding:10px 11px;border:1px solid #f4c54255;border-radius:10px;background:#f4c54212;color:#ffe18a;font-size:12px;line-height:1.5;font-weight:850}
+.valid-for.show{display:block}
+.copy-all{width:100%;margin-top:9px;border:1px solid #f4c54266;border-radius:10px;padding:10px;background:#ffffff08;color:#f7d778;font-weight:850;font-size:11px;cursor:pointer}
+.copy-all:hover{background:#f4c54218}
+.copy-all[hidden]{display:none}
+.history{margin-top:15px;border-top:1px solid #ffffff14;padding-top:12px}
+.history-title{font-size:12px;font-weight:900;color:#e7edf4;margin-bottom:8px}
+.history-empty{font-size:11px;color:var(--muted)}
+.history-entry{font-size:11px;color:#b8c2ce;padding:7px 0;border-bottom:1px solid #ffffff0d}
+.history-entry b{color:#f4d477}
+.disclaimer{font-size:10px;line-height:1.45;color:#8995a3;margin-top:13px}
+@media(max-width:480px){.panel{left:10px;bottom:72px;width:calc(100vw - 20px);max-height:78vh}.float-launch{left:12px;bottom:12px}.tab{font-size:10px}.number{font-size:15px;padding:10px 2px}}
 </style>
-
 </head>
 <body>
+<iframe id="officialFrame" src="https://app.superbancas.club/pr/1hROl7pY" title="SuperBancas — plataforma oficial" allow="autoplay; clipboard-read; clipboard-write; fullscreen; payment; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
-<header>
+<button class="float-launch" id="openPanel" type="button" aria-controls="tipsPanel" aria-expanded="false">✦ PALPITES</button>
 
-    <div class="logo">
-        <img src="logosb.webp" alt="Super Bancas Logo">
-        <h1>SUPER BANCAS</h1>
+<aside class="panel" id="tipsPanel" aria-label="Painel de palpites">
+  <div class="panel-head">
+    <div class="brand"><span class="brand-mark">✦</span><span>SUPERBANCAS <small style="display:block;font-size:9px;color:#aab4c0;font-weight:600;letter-spacing:1.5px">GERADOR DE PALPITES</small></span></div>
+    <button class="close" id="closePanel" type="button" aria-label="Fechar painel">×</button>
+  </div>
+  <div class="panel-body">
+    <div class="tabs" role="tablist" aria-label="Modalidades">
+      <button class="tab active" data-game="ptrio" type="button">PT RIO</button>
+      <button class="tab" data-game="look" type="button">LOOK</button>
+      <button class="tab" data-game="bahia" type="button">BAHIA</button>
+      <button class="tab" data-game="trivo" type="button">LOTTO TRIVO</button>
     </div>
-
-    <nav class="menu">
-        <a href="#inicio">Início</a>
-        <a href="#vantagens">Vantagens</a>
-        <a href="#acesso">Acesso</a>
-    </nav>
-
-</header>
-
-<section class="hero" id="inicio">
-
-    <div class="hero-container">
-
-        <div class="hero-text">
-
-            <h2>
-                ENTRE NA
-                <span class="gold">SUPER BANCAS</span>
-            </h2>
-
-            <p>
-                Plataforma moderna, rápida e otimizada para celular.
-                Acesse agora a Super Bancas e aproveite uma experiência completa,
-                suporte rápido e acesso imediato.
-            </p>
-
-            <div class="buttons">
-
-                <a
-                href="https://app.superbancas.club/pr/1hROl7pY"
-                target="_blank"
-                class="btn btn-primary">
-                ACESSAR AGORA
-                </a>
-
-                <a
-                href="https://superbancasbet.com.br"
-                target="_blank"
-                class="btn btn-secondary">
-                superbancasbet.com.br
-                </a>
-
-            </div>
-
-        </div>
-
-        <div class="hero-image">
-            <img src="superbancas.webp" alt="Plataforma Super Bancas">
-        </div>
-
+    <div class="section-title" id="scheduleTitle">HORÁRIOS — PT RIO</div>
+    <div class="schedule" id="schedule"></div>
+    <p class="day-note" id="dayNote"></p>
+    <button class="generate" id="generate" type="button">GERAR 10 MILHARES</button>
+    <div class="result-head"><div class="section-title" style="margin:0">SEUS 10 PALPITES</div><small id="generatedAt">Ainda não gerado</small></div>
+    <div id="validFor" class="valid-for" aria-live="polite">Gere seus palpites para ver a extração correspondente.</div>
+    <div class="numbers" id="numbers" aria-live="polite"></div>
+    <button class="copy-all" id="copyAll" type="button" hidden>▣ COPIAR TODOS OS PALPITES</button>
+    <div class="history">
+      <div class="history-title">ÚLTIMO PALPITE SALVO NESTE DISPOSITIVO</div>
+      <div id="historyContent" class="history-empty">Nenhum palpite salvo para esta modalidade.</div>
     </div>
+    <p class="disclaimer">Palpites aleatórios, sem previsão ou garantia de resultado. Os horários são uma referência informativa e podem mudar por praça, feriado ou operador. Confirme a programação vigente antes de consultar resultados. Jogue com responsabilidade e somente se tiver idade legal.</p>
+  </div>
+</aside>
 
-</section>
+<script>
+(() => {
+  const games = {
+    ptrio: {
+      title: "PT RIO",
+      slots: [
+        ["PPT","09:20","seg–sáb"],["PTM","11:00","seg–sáb"],
+        ["PT","14:20","todos os dias"],["PTV","16:00","todos os dias"],
+        ["PTN","18:00","seg, ter, qui e sex"],["Coruja","21:20","seg–sáb"]
+      ],
+      federal: ["quarta-feira","sábado"],
+      note: "Grade de referência do PT Rio. Aos domingos, a programação pode ser reduzida. Em dias de Federal (quarta e sábado), a extração federal é exibida neste quadro como referência do PT Rio."
+    },
+    look: {
+      title: "LOOK",
+      slots: [
+        ["LOOK","07:20","todos os dias"],["LOOK","09:20","todos os dias"],
+        ["LOOK","11:20","todos os dias"],["LOOK","14:20","todos os dias"],
+        ["LOOK","16:20","todos os dias"],["LOOK","18:20","todos os dias"],
+        ["LOOK","21:20","todos os dias"]
+      ],
+      note: "Horários de referência divulgados para LOOK / Goiás. Grades especiais, domingos e feriados podem sofrer alterações."
+    },
+    bahia: {
+      title: "BAHIA",
+      slots: [
+        ["1º Federal Manhã","10:00","todos os dias"],["Federal","11:30","todos os dias"],
+        ["Federal Tarde","15:00","todos os dias"],["Federal Noite","18:00","todos os dias"],
+        ["Maluca","21:00","todos os dias"]
+      ],
+      note: "Horários de referência encontrados para Bahia. O nome de cada extração segue a programação divulgada pela banca consultada; confirme alterações do dia."
+    },
+    trivo: {
+      title: "LOTTO TRIVO",
+      slots: [
+        ["LT","01:30","todos os dias"],["LT","05:30","todos os dias"],
+        ["LT","07:30","todos os dias"],["LT","09:30","todos os dias"],
+        ["LT","11:30","todos os dias"],["LT","13:30","todos os dias"],
+        ["LT","15:30","todos os dias"],["LT","18:30","todos os dias"],
+        ["LT","20:30","todos os dias"],["LT","22:30","todos os dias"]
+      ],
+      note: "Horários listados na página pública de resultados da Lotto Trivo. A disponibilidade de cada extração deve ser confirmada na programação atual."
+    }
+  };
 
-<section class="section" id="vantagens">
+  const panel = document.getElementById("tipsPanel");
+  const openBtn = document.getElementById("openPanel");
+  const closeBtn = document.getElementById("closePanel");
+  const schedule = document.getElementById("schedule");
+  const scheduleTitle = document.getElementById("scheduleTitle");
+  const dayNote = document.getElementById("dayNote");
+  const numbers = document.getElementById("numbers");
+  const generatedAt = document.getElementById("generatedAt");
+  const historyContent = document.getElementById("historyContent");
+  const validFor = document.getElementById("validFor");
+  const copyAllBtn = document.getElementById("copyAll");
+  let currentGame = "ptrio";
 
-    <div class="section-title">
-        <h3>Por que escolher a <span class="gold">Super Bancas</span>?</h3>
-        <p>Experiência otimizada, rápida e moderna.</p>
-    </div>
+  function localDayName(date) {
+    return new Intl.DateTimeFormat("pt-BR", {weekday:"long"}).format(date);
+  }
+  function renderSchedule() {
+    const game = games[currentGame];
+    const now = new Date();
+    const day = now.getDay();
+    scheduleTitle.textContent = "HORÁRIOS — " + game.title;
+    let slots = game.slots.slice();
+    let note = game.note;
+    if (currentGame === "ptrio" && (day === 3 || day === 6)) {
+      slots = slots.filter(s => s[0] !== "PTN");
+      slots.push(["PT Rio • Federal","19:00","quarta e sábado"]);
+      slots.sort((a,b) => a[1].localeCompare(b[1]));
+      note += " Hoje é dia de Federal: ela aparece no quadro do PT Rio no horário de referência das 19:00.";
+    }
+    schedule.innerHTML = slots.map(s => `<div class="slot"><b>${s[0]}</b><span>${s[1]}</span></div>`).join("");
+    dayNote.textContent = `${localDayName(now)} · ${note}`;
+  }
+  function keyFor(game) { return "superbancas_palpite_" + game; }
+  function nextDrawFor(gameKey) {
+    const game = games[gameKey];
+    const now = new Date();
+    const candidates = [];
 
-    <div class="cards">
+    // Próximo horário da grade desta modalidade, considerando a hora local do aparelho.
+    game.slots.forEach(slot => {
+      const [label, time] = slot;
+      const [hour, minute] = time.split(":").map(Number);
+      const candidate = new Date(now);
+      candidate.setHours(hour, minute, 0, 0);
+      if (candidate <= now) candidate.setDate(candidate.getDate() + 1);
+      candidates.push({label, time, date:candidate});
+    });
 
-        <div class="card">
-            <h4>⚡ Acesso Rápido</h4>
-            <p>
-                Plataforma leve e otimizada para carregar rapidamente em celulares e computadores.
-            </p>
-        </div>
+    // No PT Rio, quarta e sábado são tratados como dias de Federal no painel.
+    if (gameKey === "ptrio") {
+      const weekday = now.getDay();
+      if (weekday === 3 || weekday === 6) {
+        const [hour, minute] = "19:00".split(":").map(Number);
+        const federal = new Date(now);
+        federal.setHours(hour, minute, 0, 0);
+        if (federal <= now) federal.setDate(federal.getDate() + 1);
+        candidates.push({label:"PT Rio • Federal", time:"19:00", date:federal});
+      }
+    }
 
-        <div class="card">
-            <h4>📱 Mobile Perfeito</h4>
-            <p>
-                Site desenvolvido especialmente para funcionar perfeitamente em smartphones.
-            </p>
-        </div>
+    candidates.sort((a,b) => a.date - b.date);
+    const next = candidates[0];
+    const dateText = new Intl.DateTimeFormat("pt-BR", {
+      weekday:"long", day:"2-digit", month:"2-digit"
+    }).format(next.date);
+    return {
+      label: next.label,
+      time: next.time,
+      date: next.date.toISOString(),
+      display: `${next.label} — ${dateText}, às ${next.time}`
+    };
+  }
 
-        <div class="card">
-            <h4>💬 Suporte Rápido</h4>
-            <p>
-                Atendimento disponível diretamente pelo WhatsApp para ajudar quando necessário.
-            </p>
-        </div>
+  async function copyText(text) {
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(text);
+      } else {
+        const area = document.createElement("textarea");
+        area.value = text;
+        area.style.position = "fixed";
+        area.style.opacity = "0";
+        document.body.appendChild(area);
+        area.select();
+        document.execCommand("copy");
+        area.remove();
+      }
+      return true;
+    } catch (_) {
+      return false;
+    }
+  }
 
-    </div>
-
-</section>
-
-<section class="cta" id="acesso">
-
-    <h3>
-        Acesse agora a
-        <span class="gold">Super Bancas</span>
-    </h3>
-
-    <p>
-        Entre agora na plataforma utilizando o acesso oficial.
-    </p>
-
-    <a
-    href="https://app.superbancas.club/pr/1hROl7pY"
-    target="_blank"
-    class="btn btn-primary">
-    ENTRAR NA PLATAFORMA
-    </a>
-
-</section>
-
-<footer>
-    © 2026 Super Bancas — Todos os direitos reservados.
-</footer>
-
-<a
-href="https://wa.me/5583993370071"
-target="_blank"
-class="whatsapp"
-aria-label="WhatsApp">
-
-<svg viewBox="0 0 32 32">
-<path d="M16.04 3C8.84 3 3 8.74 3 15.82c0 2.5.74 4.94 2.13 7.03L3 29l6.36-2.08a13.2 13.2 0 0 0 6.68 1.8h.01C23.2 28.72 29 22.98 29 15.9 29 8.74 23.2 3 16.04 3zm0 23.43c-2.02 0-4-.54-5.74-1.57l-.41-.24-3.77 1.23 1.24-3.66-.27-.42a10.37 10.37 0 0 1-1.6-5.55c0-5.74 4.73-10.4 10.55-10.4 5.8 0 10.53 4.66 10.53 10.4 0 5.75-4.72 10.41-10.53 10.41zm5.78-7.82c-.31-.15-1.84-.9-2.13-1-.28-.1-.48-.15-.68.15-.2.3-.78 1-.95 1.2-.18.2-.35.22-.66.08-.3-.15-1.26-.46-2.4-1.47-.89-.78-1.5-1.74-1.68-2.04-.18-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.08-.15-.68-1.62-.93-2.22-.24-.58-.49-.5-.68-.5h-.58c-.2 0-.52.08-.8.38-.27.3-1.05 1.02-1.05 2.49 0 1.47 1.08 2.89 1.23 3.09.15.2 2.13 3.34 5.26 4.55.74.32 1.33.5 1.78.64.75.24 1.44.2 1.98.12.6-.09 1.84-.75 2.1-1.47.26-.72.26-1.33.18-1.46-.08-.13-.28-.2-.58-.35z"/>
-</svg>
-
-</a>
-
+  function renderSaved() {
+    const saved = localStorage.getItem(keyFor(currentGame));
+    numbers.innerHTML = "";
+    copyAllBtn.hidden = true;
+    validFor.classList.remove("show");
+    if (!saved) {
+      generatedAt.textContent = "Ainda não gerado";
+      historyContent.textContent = "Nenhum palpite salvo para esta modalidade.";
+      historyContent.className = "history-empty";
+      return;
+    }
+    try {
+      const data = JSON.parse(saved);
+      numbers.innerHTML = data.values.map((n, index) =>
+        `<button class="number" type="button" data-number="${n}" aria-label="Copiar milhar ${n}">${n}</button>`
+      ).join("");
+      generatedAt.textContent = data.dateLabel || "Salvo";
+      if (data.draw && data.draw.display) {
+        validFor.textContent = "PALPITE GERADO PARA: " + data.draw.display;
+        validFor.classList.add("show");
+      }
+      copyAllBtn.hidden = false;
+      historyContent.className = "";
+      historyContent.innerHTML = `<div class="history-entry"><b>${data.dateLabel}</b><br>${data.values.join(" · ")}${data.draw ? `<br><b>Válido para:</b> ${data.draw.display}` : ""}</div>`;
+    } catch (_) {
+      localStorage.removeItem(keyFor(currentGame));
+      historyContent.textContent = "Não foi possível ler o palpite salvo.";
+    }
+  }
+  function generate() {
+    const values = new Set();
+    while (values.size < 10) values.add(String(Math.floor(Math.random() * 10000)).padStart(4,"0"));
+    const list = [...values];
+    const dateLabel = new Intl.DateTimeFormat("pt-BR",{dateStyle:"short",timeStyle:"short"}).format(new Date());
+    const draw = nextDrawFor(currentGame);
+    localStorage.setItem(keyFor(currentGame), JSON.stringify({values:list,dateLabel,draw}));
+    renderSaved();
+  }
+  function selectGame(game) {
+    currentGame = game;
+    document.querySelectorAll(".tab").forEach(btn => btn.classList.toggle("active", btn.dataset.game === game));
+    renderSchedule();
+    renderSaved();
+  }
+  openBtn.addEventListener("click", () => {
+    panel.classList.add("open");
+    openBtn.setAttribute("aria-expanded","true");
+  });
+  closeBtn.addEventListener("click", () => {
+    panel.classList.remove("open");
+    openBtn.setAttribute("aria-expanded","false");
+  });
+  document.querySelectorAll(".tab").forEach(btn => btn.addEventListener("click", () => selectGame(btn.dataset.game)));
+  document.getElementById("generate").addEventListener("click", generate);
+  numbers.addEventListener("click", async event => {
+    const button = event.target.closest("[data-number]");
+    if (!button) return;
+    const ok = await copyText(button.dataset.number);
+    const original = button.dataset.number;
+    button.textContent = ok ? "COPIADO!" : original;
+    if (ok) setTimeout(() => { button.textContent = original; }, 1000);
+  });
+  copyAllBtn.addEventListener("click", async () => {
+    const saved = localStorage.getItem(keyFor(currentGame));
+    if (!saved) return;
+    const data = JSON.parse(saved);
+    const ok = await copyText(data.values.join("\n"));
+    copyAllBtn.textContent = ok ? "✓ PALPITES COPIADOS" : "NÃO FOI POSSÍVEL COPIAR";
+    setTimeout(() => { copyAllBtn.textContent = "▣ COPIAR TODOS OS PALPITES"; }, 1400);
+  });
+  renderSchedule();
+  renderSaved();
+})();
+</script>
 </body>
 </html>
